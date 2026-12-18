@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 72 72" stroke-width="4" stroke-linejoin="round">
+  <style>
+    .you { fill: #3b5bdb; stroke: #3b5bdb; }
+    .it { fill: #22211f; stroke: #22211f; }
+    @media (prefers-color-scheme: dark) {
+      .you { fill: #8ea4ff; stroke: #8ea4ff; }
+      .it { fill: #e9e7e3; stroke: #e9e7e3; }
+    }
+  </style>
+  <path class="you" d="M18 28 L46 50 L18 72 Z"/>
+  <path class="it" d="M82 28 L54 50 L82 72 Z"/>
+</svg>
